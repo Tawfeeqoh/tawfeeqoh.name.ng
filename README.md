@@ -1,26 +1,9 @@
-# Tawfeeqoh / iamtaw
+# Tawfeeqoh Hamzat / iamtaw
 
-My personal homepage. A small, fast introduction to who I am, what I build and where to find my work.
+Dedicated static homepage for https://tawfeeqoh.name.ng, connecting the portfolio, THE MARGIN and verified public social profiles. Local fonts, portrait, project image, CSS wordmark and favicon.
 
-**Live:** https://tawfeeqoh.name.ng/
+Identity SEO uses ProfilePage, Person and WebSite JSON-LD with stable entity IDs and sameAs links. Local service phrases remain in metadata/schema, not the visible homepage. The root sitemap includes the canonical homepage only; the two separate subdomains maintain their own sitemaps.
 
-## Built with
+Deploy dist/ via the existing Vercel project tawfeeqoh. The root domain requires its Cloudflare DNS to point to the target returned by Vercel; do not alter email or subdomain records.
 
-HTML, CSS and JavaScript. No framework or build step. The page works without JavaScript, uses locally hosted fonts and respects reduced-motion preferences.
-
-## Run locally
-
-```sh
-python3 -m http.server 8080 --directory dist
-```
-
-Open http://localhost:8080. Deploy `dist/` as the static site; `vercel.json` contains the hosting configuration.
-
-## In this repo
-
-- `dist/` — the website source and assets, including favicons, sitemap and robots.txt
-- `vercel.json` — deployment configuration
-
-The portfolio and THE MARGIN are separate sites, linked from this homepage.
-
-Built by Tawfeeqoh Hamzat.
+Google Analytics: standard asynchronous gtag.js with measurement ID G-EVYDC6DXZJ is installed in the head of the homepage and 404 page.
