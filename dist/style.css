@@ -13,3 +13,44 @@
 .network-links{display:flex;align-items:center;flex-wrap:wrap;gap:22px;font-size:12px}.network-links a{min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px}footer{flex-wrap:wrap}footer .network-links{margin-left:auto}@media(max-width:700px){footer .network-links{width:100%;margin:0;gap:20px}footer .network-links a{font-size:12px}footer p{margin:0}}
 
 .home-brand-note{display:grid;grid-template-columns:1fr 1fr;gap:8%;padding-block:65px;border-top:1px solid var(--line)}.home-brand-note h2{font-size:clamp(34px,4vw,56px);line-height:1.1;margin-top:20px;letter-spacing:-.05em}.home-brand-note>div:last-child{align-self:center}.home-brand-note>div:last-child>p{font-size:17px;line-height:1.8;max-width:480px}@media(max-width:700px){.home-brand-note{grid-template-columns:1fr;gap:28px;padding-block:45px}.home-brand-note>div:last-child>p{font-size:16px}}
+
+/* Sales offer — services, pricing, how it works, selected work. Uses existing variables only. */
+.hero-ctas{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;margin-top:30px}
+.whatsapp-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border:1px solid var(--mulberry);border-radius:40px;background:var(--mulberry);color:var(--cream);font-size:14px}
+.whatsapp-btn:hover{background:var(--pink);color:var(--ink)}
+.price-anchor{font-size:15px;margin-top:22px;max-width:480px}
+.price-anchor .price-now{font-weight:800;color:var(--mulberry);font-size:18px}
+.price-was{color:var(--mulberry)}
+.price-was s{opacity:.6}
+.services,.pricing,.how,.selected-work{border-top:1px solid var(--line);padding-top:65px;padding-bottom:75px}
+.service-list,.how-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.service-list li,.how-list li{border:1px solid var(--line);padding:28px}
+.service-no{display:block;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--mulberry);margin-bottom:16px}
+.service-list h3,.how-list h3{font-size:26px;margin-bottom:12px}
+.service-list p,.how-list p{font-size:15px;max-width:480px}
+.service-price{margin-top:16px;font-size:14px;color:var(--mulberry)}
+.service-price .price-now{font-weight:800;font-size:16px}
+.price-toggle{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:28px;font-size:14px}
+.price-toggle button{min-height:44px;padding:9px 16px;border:1px solid var(--mulberry);border-radius:40px;background:transparent;color:var(--mulberry);font:inherit;cursor:pointer}
+.price-toggle button[aria-pressed="true"]{background:var(--mulberry);color:var(--cream)}
+.pricing-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.price-card{border:1px solid var(--line);padding:30px;background:var(--cream)}
+.price-card h3{font-size:30px;margin:12px 0}
+.price-amount{font-size:clamp(34px,4vw,48px);font-family:Manrope,Arial,sans-serif;font-weight:800;color:var(--mulberry);letter-spacing:-.05em;margin:10px 0}
+.price-amount .price-was{font-size:20px}
+.price-card ul{margin:18px 0 24px;padding-left:20px;font-size:15px;line-height:1.8}
+.price-card-quote{background:var(--mulberry);color:var(--cream)}
+.price-card-quote h3{color:var(--cream)}
+.price-card-quote .intro-cta{color:var(--cream);border-color:var(--cream)}
+.work-cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px}
+.work-card{border:1px solid var(--line);padding:28px}
+.work-card h3{font-size:26px;margin:12px 0}
+.work-card p{font-size:15px}
+.work-card p a{text-decoration:underline;text-underline-offset:4px;color:var(--mulberry)}
+.work-more{margin-top:28px}
+.contact .price-toggle{justify-content:center}
+.contact .price-anchor{margin-inline:auto}
+.contact-ctas{justify-content:center}
+@media(max-width:1000px){.work-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.services,.pricing,.how,.selected-work{padding-block:42px 48px}.service-list,.how-list,.pricing-grid,.work-cards{grid-template-columns:1fr;gap:24px}.service-list li,.how-list li,.price-card,.work-card{padding:24px}.hero-ctas{gap:12px 20px}}
+@media(prefers-reduced-motion:reduce){.whatsapp-btn,.price-toggle button{transition:none!important}}
