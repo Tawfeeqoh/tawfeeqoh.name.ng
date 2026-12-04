@@ -30,7 +30,7 @@
 .service-list p,.how-list p{font-size:15px;max-width:480px}
 .service-price{margin-top:16px;font-size:14px;color:var(--mulberry)}
 .service-price .price-now{font-weight:800;font-size:16px}
-.pricing-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.pricing-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px}
 .price-card{border:1px solid var(--line);padding:30px;background:var(--cream)}
 .price-card h3{font-size:30px;margin:12px 0}
 .price-amount{font-size:clamp(34px,4vw,48px);font-family:Manrope,Arial,sans-serif;font-weight:800;color:var(--mulberry);letter-spacing:-.05em;margin:10px 0}
@@ -50,3 +50,11 @@
 @media(max-width:1000px){.work-cards{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.services,.pricing,.how,.selected-work{padding-block:42px 48px}.service-list,.how-list,.pricing-grid,.work-cards{grid-template-columns:1fr;gap:24px}.service-list li,.how-list li,.price-card,.work-card{padding:24px}.hero-ctas{gap:12px 20px}}
 @media(prefers-reduced-motion:reduce){.whatsapp-btn{transition:none!important}}
+
+.pricing-sub{font-size:28px;margin:48px 0 20px}
+.pricing-sub:first-of-type{margin-top:10px}
+.price-card-featured{border:2px solid var(--mulberry)}
+.price-per{font-size:16px;font-family:'DM Sans',Arial,sans-serif;font-weight:400;letter-spacing:0;color:var(--ink)}
+.tier-note{margin-top:28px;font-size:14px;color:var(--mulberry);max-width:640px}
+@media(max-width:1000px){.pricing-grid{grid-template-columns:1fr 1fr}.pricing-sub{font-size:25px}}
+@media(max-width:700px){.pricing-sub{margin:36px 0 16px}}
