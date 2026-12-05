@@ -9,7 +9,7 @@ internalLinks.forEach(link => link.addEventListener('click', () => {
   }
 }));
 
-// Automatic location-aware pricing only — no manual switch.
+// Automatic location-aware pricing only. No manual switch.
 // Default HTML is the Nigerian price, so no-JS still shows a price.
 // Detection: ipapi.co (3s timeout, fail silently), fallback Africa/Lagos timezone, else USD.
 // If detection fails, the Nigerian price stays. No navigator.geolocation is used.
