@@ -64,3 +64,11 @@
 
 /* Longer main nav, for the separate Services, Pricing, How it works and Contact pages. */
 @media(max-width:700px){.header nav{flex-wrap:wrap}}
+
+/* Legal pages: Privacy Policy and Terms of Service. */
+.legal{border-top:1px solid var(--line);padding-top:65px;padding-bottom:75px}
+.legal h3{font-size:26px;margin:36px 0 12px}
+.legal p{font-size:15px;line-height:1.8;max-width:720px;margin-bottom:12px}
+.legal ul{margin:12px 0 24px;padding-left:20px;font-size:15px;line-height:1.8;max-width:720px}
+.legal a{text-decoration:underline;text-underline-offset:4px;color:var(--mulberry)}
+@media(max-width:700px){.legal{padding-block:42px 48px}.legal h3{font-size:23px}}
