@@ -1,10 +1,60 @@
 <!doctype html><html lang="en-GB"><head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVYDC6DXZJ"></script>
+<!-- Google Analytics, loaded only after cookie consent -->
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-EVYDC6DXZJ');
+(function () {
+  var KEY = 'iamtaw-cookie-consent';
+  window.iamtawCookieChoice = function () {
+    try { return localStorage.getItem(KEY); } catch (e) { return null; }
+  };
+  window.iamtawLoadAnalytics = function () {
+    if (window.__iamtawGaLoaded) return;
+    window.__iamtawGaLoaded = true;
+    window['ga-disable-G-EVYDC6DXZJ'] = false;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-EVYDC6DXZJ';
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', 'G-EVYDC6DXZJ');
+  };
+  if (window.iamtawCookieChoice() === 'accepted') window.iamtawLoadAnalytics();
+})();
 </script>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | iamtaw</title><link rel="stylesheet" href="/style.css"></head><body><main class="not-found"><p class="eyebrow">404 / A small detour</p><h1>Let’s get you<br><em>back home.</em></h1><a href="/">Return to the homepage </a></main></body></html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | iamtaw</title><link rel="stylesheet" href="/style.css?v=2"></head><body><main class="not-found"><p class="eyebrow">404 / A small detour</p><h1>Let’s get you<br><em>back home.</em></h1><a href="/">Return to the homepage </a></main><div class="cookie-notice" id="cookie-notice" role="region" aria-label="Cookie choices" hidden><p class="cookie-title">Cookies on this site</p><p>I use Google Analytics cookies to see which pages people visit. They only load if you accept. You can change your mind any time with Cookie settings in the footer. <a href="/privacy/">Read the Privacy Policy</a>.</p><div class="cookie-actions"><button type="button" class="cookie-accept" data-cookie-accept>Accept</button><button type="button" class="cookie-reject" data-cookie-reject>Reject</button></div></div><script>
+(function () {
+  var KEY = 'iamtaw-cookie-consent';
+  var banner = document.getElementById('cookie-notice');
+  if (!banner) return;
+  function save(value) { try { localStorage.setItem(KEY, value); } catch (e) {} }
+  function show(focus) {
+    banner.hidden = false;
+    if (focus) banner.querySelector('[data-cookie-accept]').focus();
+  }
+  function clearAnalyticsCookies() {
+    window['ga-disable-G-EVYDC6DXZJ'] = true;
+    document.cookie.split(';').forEach(function (c) {
+      var name = c.split('=')[0].trim();
+      if (name === '_ga' || name.indexOf('_ga_') === 0 || name === '_gid') {
+        document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+        document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.' + location.hostname;
+      }
+    });
+  }
+  if (!window.iamtawCookieChoice()) show(false);
+  banner.querySelector('[data-cookie-accept]').addEventListener('click', function () {
+    save('accepted');
+    banner.hidden = true;
+    window.iamtawLoadAnalytics();
+  });
+  banner.querySelector('[data-cookie-reject]').addEventListener('click', function () {
+    save('rejected');
+    clearAnalyticsCookies();
+    banner.hidden = true;
+  });
+  document.querySelectorAll('[data-cookie-settings]').forEach(function (btn) {
+    btn.addEventListener('click', function () { show(true); });
+  });
+})();
+</script></body></html>
